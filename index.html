@@ -6,57 +6,57 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<style type="text/css">
-      /* CLIENT-SPECIFIC STYLES */
+			/* keep email apps from resizing text */
 			body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
 			table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
 			img { -ms-interpolation-mode: bicubic; }
-			
-			/* RESET STYLES */
+
+			/* reset the default spacing */
 			img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
 			table { border-collapse: collapse !important; }
 			body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
-			
-			/* iOS BLUE LINKS */
+
+			/* keep iOS from changing link colors */
 			a[x-apple-data-detectors] {
-			    color: inherit !important;
-			    text-decoration: none !important;
-			    font-size: inherit !important;
-			    font-family: inherit !important;
-			    font-weight: inherit !important;
-			    line-height: inherit !important;
-			}
-			
-			/* GMAIL BLUE LINKS */
-			u + #body a {
-			    color: inherit;
-			    text-decoration: none;
-			    font-size: inherit;
-			    font-family: inherit;
-			    font-weight: inherit;
-			    line-height: inherit;
-			}
-			
-			/* SAMSUNG MAIL BLUE LINKS */
-			#MessageViewBody a {
-			    color: inherit;
-			    text-decoration: none;
-			    font-size: inherit;
-			    font-family: inherit;
-			    font-weight: inherit;
-			    line-height: inherit;
+				color: inherit !important;
+				text-decoration: none !important;
+				font-size: inherit !important;
+				font-family: inherit !important;
+				font-weight: inherit !important;
+				line-height: inherit !important;
 			}
 
-			/* Universal styles for links and stuff */
+			/* keep the link styles in Gmail */
+			u + #body a {
+				color: inherit;
+				text-decoration: none;
+				font-size: inherit;
+				font-family: inherit;
+				font-weight: inherit;
+				line-height: inherit;
+			}
+
+			/* keep the link styles in Samsung Mail */
+			#MessageViewBody a {
+				color: inherit;
+				text-decoration: none;
+				font-size: inherit;
+				font-family: inherit;
+				font-weight: inherit;
+				line-height: inherit;
+			}
+
+			/* fade links a little on hover */
 			a:hover { opacity: 0.8; }
 
-			/* PROJECT 1 CHANGE: Keyframe animation using background position */
+			/* move the gradient across the button */
 			@keyframes button-color {
 				0% { background-position: 0% 50%; }
 				50% { background-position: 100% 50%; }
 				100% { background-position: 100% 50%; }
 			}
 
-			/* PROJECT 1 CHANGE: Animation and transition for the button */
+			/* colors and animation for the button */
 			.progress-button {
 				animation: button-color 3s ease infinite;
 				background-image: linear-gradient(90deg, #5d2e8c, #e63946, #168aad, #5d2e8c);
@@ -65,7 +65,7 @@
 				transition: all 0.2s ease;
 			}
 
-			/* PROJECT 1 CHANGE: Interactive button hover */
+			/* lift the button a little on hover */
 			.progress-button:hover {
 				background-image: linear-gradient(#3c1c59, #3c1c59) !important;
 				box-shadow: 0 4px 8px #777777;
@@ -75,7 +75,7 @@
 				transform: translateY(-2px);
 			}
 
-			/* PROJECT 1 CHANGE: Radio button interactivity */
+			/* hide the radio circles and use the labels */
 			.character-choice {
 				display: none;
 			}
@@ -98,7 +98,13 @@
 				background-color: #dddddd;
 			}
 
+			/* show all the roles if the email app skips the picker */
 			.character-slide {
+				display: block;
+			}
+
+			/* hide the other roles when a character is picked */
+			.character-choice:checked ~ .character-slide {
 				display: none;
 			}
 
@@ -125,19 +131,19 @@
 			#blade:checked ~ .blade-slide {
 				display: block;
 			}
-			
-			/* Responsive styles */
+
+			/* styles for phones */
 			@media screen and (max-width: 600px) {
 				.email-container { width: 100% !important; }
 				.email-content { padding-left: 20px !important; padding-right: 20px !important; }
 				.hero-image { height: auto !important; max-width: 100% !important; width: 100% !important; }
 
-				/* PROJECT 1 CHANGE: Make the fixed email table mobile responsive */
+				/* let the email fit the screen */
 				.mobile {
 					width: 100% !important;
 				}
 
-				/* PROJECT 1 CHANGE: Stack the two and three column tables */
+				/* stack the columns on phones */
 				.block {
 					display: block !important;
 					float: none !important;
@@ -145,7 +151,7 @@
 					width: 100% !important;
 				}
 
-				/* PROJECT 1 CHANGE: Adjust heading and column text on mobile */
+				/* make the text a little smaller on phones */
 				.email-heading {
 					font-size: 26px !important;
 				}
@@ -158,59 +164,59 @@
 	</head>
 	<body id="body" style="margin: 0 !important; padding: 0 !important; background-color: #eeeeee;">
 
-	<!-- This TABLE contains the entire email. -->
+	<!-- table around the whole email -->
 		<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #eeeeee;">
 			<tr>
 				<td align="center" style="padding: 20px 10px;">
 
-		<!-- PROJECT 1 CHANGE: Added mobile class to the 600px fixed table -->
+		<!-- main part of the email -->
 		<table class="email-container mobile" role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; max-width: 600px; width: 100%;">
 			<tr>
 				<td style="padding: 20px;">
 
-			<!-- Logo image -->
+			<!-- game logo -->
 			<div style="padding: 10px 0 25px; text-align: center;">
-				<img src="images/Marvel-Tokon-Logo.png" alt="Marvel Tokon Fighting Souls logo" width="220" style="display: inline-block; height: auto; max-width: 100%;"/>
+				<img src="https://andyjm24.github.io/comp-584-project1-ajm/images/Marvel-Tokon-Logo.png" alt="Marvel Tokon Fighting Souls logo" width="220" style="display: inline-block; height: auto; max-width: 100%;"/>
 			</div>
 
-			<!-- Headline -->
+			<!-- email title -->
 			<div style="text-align: center;">
 				<h1 class="email-heading" style="color: #111111; font-family: Arial, sans-serif; font-size: 30px; margin: 0 0 30px;">Marvel Tokon Rank Progress</h1>
 			</div>
 
-			<!-- Hero Image -->
+			<!-- main image -->
 			<div style="text-align: center;">
-				<img class="hero-image" src="images/Marvel-Tokon-Wide-Image.jpg" alt="Marvel Tokon characters displayed" width="550" style="display: block; height: auto; max-width: 100%; width: 100%;"/>
+				<img class="hero-image" src="https://andyjm24.github.io/comp-584-project1-ajm/images/Marvel-Tokon-Wide-Image.jpg" alt="Marvel Tokon characters displayed" width="550" style="display: block; height: auto; max-width: 100%; width: 100%;"/>
 			</div>
 
-			<!-- Body copy -->
+			<!-- rank and match update -->
 			<div id="progress" class="email-content" style="padding: 15px 0 20px;">
 				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;">Welcome to my Marvel Tokon progress report. I created this email template not just for the project but also to keep track of the characters I am currently using and my progress in ranked.</p>
 
-				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;"><strong>Current Team:</strong> Spider-Man, Magik, Black Panther, and Blade<br><strong>Current Rank:</strong> Master Rank<br><strong>Rank Number:</strong> 738</p>
+				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;"><strong>Current Team:</strong> Spider-Man, Magik, Black Panther, and Blade<br><strong>Current Rank:</strong> Master Rank<br><strong>Rank Number:</strong> 144</p>
 
 				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;"><strong>Recent Match Record:</strong> 14 wins and 5 losses.</p>
 			</div>
-			
-			<!-- Background Image w/ text -->
-			<div style="background-color: #333333; background-image: url('images/Marvel-Tokon-Background.jpg'); background-position: center; background-size: cover; padding: 30px 20px;">
+
+			<!-- goal text over the background image -->
+			<div style="background-color: #333333; background-image: url('https://andyjm24.github.io/comp-584-project1-ajm/images/Marvel-Tokon-Background.jpg'); background-position: center; background-size: cover; padding: 30px 20px;">
 				<div style="background-color: #111111; background-color: rgba(0, 0, 0, 0.80); padding: 20px;">
 					<p style="color: #ffffff; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Current Goal:</strong> As of now trying to increase my rank in the leaderboards since I have found the team I am most comfortable with or at least winning with.</p>
 				</div>
 			</div>
-			
-			<!-- Button -->
+
+			<!-- main button -->
 			<div style="padding: 35px 0; text-align: center;">
-				<!-- PROJECT 1 CHANGE: Added class, animation, hover, and useful destination -->
+				<!-- jump to the character picker -->
 				<a class="progress-button" href="#team-selector" style="background-color: #5d2e8c; border-radius: 5px; color: #ffffff; display: inline-block; font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; padding: 15px 28px; text-decoration: none;">Choose a current Character</a>
 			</div>
 
-			<!-- PROJECT 1 CHANGE: Two column component -->
+			<!-- two columns for what is working and what needs work -->
 			<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
 				<tr>
 					<td style="padding: 0 0 25px;">
 
-						<!-- Left column -->
+						<!-- what is working -->
 						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="48%" style="background-color: #eeeeee;">
 							<tr>
 								<td style="padding: 20px;">
@@ -221,7 +227,7 @@
 							</tr>
 						</table>
 
-						<!-- Right column -->
+						<!-- what needs work -->
 						<table class="block" align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="48%" style="background-color: #eeeeee;">
 							<tr>
 								<td style="padding: 20px;">
@@ -236,12 +242,12 @@
 				</tr>
 			</table>
 
-			<!-- PROJECT 1 CHANGE: Three column component -->
+			<!-- three columns for the quick stats -->
 			<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
 				<tr>
 					<td style="padding: 0 0 30px;">
 
-						<!-- First column -->
+						<!-- main character -->
 						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
 							<tr>
 								<td align="center" style="padding: 15px 8px;">
@@ -252,24 +258,24 @@
 							</tr>
 						</table>
 
-						<!-- Second column -->
+						<!-- last time I played -->
 						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
 							<tr>
 								<td align="center" style="padding: 15px 8px;">
 									<h3 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 18px; margin: 0 0 8px;">Last Played</h3>
 
-									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">October 1, 2026</p>
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">December 7, 2026</p>
 								</td>
 							</tr>
 						</table>
 
-						<!-- Third column -->
+						<!-- rank goal -->
 						<table class="block" align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
 							<tr>
 								<td align="center" style="padding: 15px 8px;">
 									<h3 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 18px; margin: 0 0 8px;">Goal</h3>
 
-									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">Top 500</p>
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">Top 100</p>
 								</td>
 							</tr>
 						</table>
@@ -278,7 +284,7 @@
 				</tr>
 			</table>
 
-			<!-- PROJECT 1 CHANGE: Radio button and checked-state interaction -->
+			<!-- pick a character to see their role -->
 			<div id="team-selector" style="border-top: 2px solid #eeeeee; padding: 25px 0; text-align: center;">
 				<h2 style="color: #111111; font-family: Arial, sans-serif; font-size: 24px; margin: 0 0 12px;">Current Team</h2>
 
@@ -311,11 +317,11 @@
 				</div>
 			</div>
 
-			<!-- Footer information: Always include an unsubscribe link! -->
+			<!-- footer and unsubscribe link -->
 			<div style="padding: 0 0 20px;">
 				<p style="color: #777777; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; margin: 0 0 15px;">Feel free to <a href="#" style="color: #5d2e8c;">unsubscribe</a>.</p>
 
-				<!-- PROJECT 1 CHANGE: Updated assignment name -->
+				<!-- class and project name -->
 				<p style="color: #777777; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; margin: 0;">COMP 584 Project 1</p>
 			</div>
 
