@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Marvel Tokon Rank Progress</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<style type="text/css">
+      /* CLIENT-SPECIFIC STYLES */
+			body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+			table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+			img { -ms-interpolation-mode: bicubic; }
+			
+			/* RESET STYLES */
+			img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+			table { border-collapse: collapse !important; }
+			body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+			
+			/* iOS BLUE LINKS */
+			a[x-apple-data-detectors] {
+			    color: inherit !important;
+			    text-decoration: none !important;
+			    font-size: inherit !important;
+			    font-family: inherit !important;
+			    font-weight: inherit !important;
+			    line-height: inherit !important;
+			}
+			
+			/* GMAIL BLUE LINKS */
+			u + #body a {
+			    color: inherit;
+			    text-decoration: none;
+			    font-size: inherit;
+			    font-family: inherit;
+			    font-weight: inherit;
+			    line-height: inherit;
+			}
+			
+			/* SAMSUNG MAIL BLUE LINKS */
+			#MessageViewBody a {
+			    color: inherit;
+			    text-decoration: none;
+			    font-size: inherit;
+			    font-family: inherit;
+			    font-weight: inherit;
+			    line-height: inherit;
+			}
+
+			/* Universal styles for links and stuff */
+			a:hover { opacity: 0.8; }
+
+			/* PROJECT 1 CHANGE: Keyframe animation using background position */
+			@keyframes button-color {
+				0% { background-position: 0% 50%; }
+				50% { background-position: 100% 50%; }
+				100% { background-position: 100% 50%; }
+			}
+
+			/* PROJECT 1 CHANGE: Animation and transition for the button */
+			.progress-button {
+				animation: button-color 3s ease infinite;
+				background-image: linear-gradient(90deg, #5d2e8c, #e63946, #168aad, #5d2e8c);
+				background-size: 300% 100%;
+				box-shadow: 0 4px 10px #999999;
+				transition: all 0.2s ease;
+			}
+
+			/* PROJECT 1 CHANGE: Interactive button hover */
+			.progress-button:hover {
+				background-image: linear-gradient(#3c1c59, #3c1c59) !important;
+				box-shadow: 0 4px 8px #777777;
+				color: #ffffff !important;
+				letter-spacing: 0.5px;
+				opacity: 1;
+				transform: translateY(-2px);
+			}
+
+			/* PROJECT 1 CHANGE: Radio button interactivity */
+			.character-choice {
+				display: none;
+			}
+
+			.choice-label {
+				background-color: #eeeeee;
+				border: 2px solid #5d2e8c;
+				border-radius: 4px;
+				color: #5d2e8c;
+				cursor: pointer;
+				display: inline-block;
+				font-family: Arial, sans-serif;
+				font-size: 14px;
+				font-weight: bold;
+				margin: 5px;
+				padding: 10px 12px;
+			}
+
+			.choice-label:hover {
+				background-color: #dddddd;
+			}
+
+			.character-slide {
+				display: none;
+			}
+
+			#spider-man:checked ~ .spider-man-label,
+			#magik:checked ~ .magik-label,
+			#black-panther:checked ~ .black-panther-label,
+			#blade:checked ~ .blade-label {
+				background-color: #5d2e8c;
+				color: #ffffff;
+			}
+
+			#spider-man:checked ~ .spider-man-slide {
+				display: block;
+			}
+
+			#magik:checked ~ .magik-slide {
+				display: block;
+			}
+
+			#black-panther:checked ~ .black-panther-slide {
+				display: block;
+			}
+
+			#blade:checked ~ .blade-slide {
+				display: block;
+			}
+			
+			/* Responsive styles */
+			@media screen and (max-width: 600px) {
+				.email-container { width: 100% !important; }
+				.email-content { padding-left: 20px !important; padding-right: 20px !important; }
+				.hero-image { height: auto !important; max-width: 100% !important; width: 100% !important; }
+
+				/* PROJECT 1 CHANGE: Make the fixed email table mobile responsive */
+				.mobile {
+					width: 100% !important;
+				}
+
+				/* PROJECT 1 CHANGE: Stack the two and three column tables */
+				.block {
+					display: block !important;
+					float: none !important;
+					margin: 0 auto !important;
+					width: 100% !important;
+				}
+
+				/* PROJECT 1 CHANGE: Adjust heading and column text on mobile */
+				.email-heading {
+					font-size: 26px !important;
+				}
+
+				.column-text {
+					font-size: 15px !important;
+				}
+			}
+		</style>
+	</head>
+	<body id="body" style="margin: 0 !important; padding: 0 !important; background-color: #eeeeee;">
+
+	<!-- This TABLE contains the entire email. -->
+		<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #eeeeee;">
+			<tr>
+				<td align="center" style="padding: 20px 10px;">
+
+		<!-- PROJECT 1 CHANGE: Added mobile class to the 600px fixed table -->
+		<table class="email-container mobile" role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; max-width: 600px; width: 100%;">
+			<tr>
+				<td style="padding: 20px;">
+
+			<!-- Logo image -->
+			<div style="padding: 10px 0 25px; text-align: center;">
+				<img src="images/Marvel-Tokon-Logo.png" alt="Marvel Tokon Fighting Souls logo" width="220" style="display: inline-block; height: auto; max-width: 100%;"/>
+			</div>
+
+			<!-- Headline -->
+			<div style="text-align: center;">
+				<h1 class="email-heading" style="color: #111111; font-family: Arial, sans-serif; font-size: 30px; margin: 0 0 30px;">Marvel Tokon Rank Progress</h1>
+			</div>
+
+			<!-- Hero Image -->
+			<div style="text-align: center;">
+				<img class="hero-image" src="images/Marvel-Tokon-Wide-Image.jpg" alt="Marvel Tokon characters displayed" width="550" style="display: block; height: auto; max-width: 100%; width: 100%;"/>
+			</div>
+
+			<!-- Body copy -->
+			<div id="progress" class="email-content" style="padding: 15px 0 20px;">
+				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;">Welcome to my Marvel Tokon progress report. I created this email template not just for the project but also to keep track of the characters I am currently using and my progress in ranked.</p>
+
+				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;"><strong>Current Team:</strong> Spider-Man, Magik, Black Panther, and Blade<br><strong>Current Rank:</strong> Master Rank<br><strong>Rank Number:</strong> 738</p>
+
+				<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0 0 18px;"><strong>Recent Match Record:</strong> 14 wins and 5 losses.</p>
+			</div>
+			
+			<!-- Background Image w/ text -->
+			<div style="background-color: #333333; background-image: url('images/Marvel-Tokon-Background.jpg'); background-position: center; background-size: cover; padding: 30px 20px;">
+				<div style="background-color: #111111; background-color: rgba(0, 0, 0, 0.80); padding: 20px;">
+					<p style="color: #ffffff; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Current Goal:</strong> As of now trying to increase my rank in the leaderboards since I have found the team I am most comfortable with or at least winning with.</p>
+				</div>
+			</div>
+			
+			<!-- Button -->
+			<div style="padding: 35px 0; text-align: center;">
+				<!-- PROJECT 1 CHANGE: Added class, animation, hover, and useful destination -->
+				<a class="progress-button" href="#team-selector" style="background-color: #5d2e8c; border-radius: 5px; color: #ffffff; display: inline-block; font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; padding: 15px 28px; text-decoration: none;">Choose a current Character</a>
+			</div>
+
+			<!-- PROJECT 1 CHANGE: Two column component -->
+			<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+				<tr>
+					<td style="padding: 0 0 25px;">
+
+						<!-- Left column -->
+						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="48%" style="background-color: #eeeeee;">
+							<tr>
+								<td style="padding: 20px;">
+									<h2 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 20px; margin: 0 0 10px;">What Is Working</h2>
+
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;">My current team has strong movement and gives me several ways to continue combos solo or with tagging.</p>
+								</td>
+							</tr>
+						</table>
+
+						<!-- Right column -->
+						<table class="block" align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="48%" style="background-color: #eeeeee;">
+							<tr>
+								<td style="padding: 20px;">
+									<h2 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 20px; margin: 0 0 10px;">What Needs Work</h2>
+
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;">I still need to improve confirms in scramble situations, setups with the rest of my team, how to deal with zoning consistently, and neutral with the rest of my team.</p>
+								</td>
+							</tr>
+						</table>
+
+					</td>
+				</tr>
+			</table>
+
+			<!-- PROJECT 1 CHANGE: Three column component -->
+			<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+				<tr>
+					<td style="padding: 0 0 30px;">
+
+						<!-- First column -->
+						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
+							<tr>
+								<td align="center" style="padding: 15px 8px;">
+									<h3 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 18px; margin: 0 0 8px;">Main</h3>
+
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">Spider-Man</p>
+								</td>
+							</tr>
+						</table>
+
+						<!-- Second column -->
+						<table class="block" align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
+							<tr>
+								<td align="center" style="padding: 15px 8px;">
+									<h3 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 18px; margin: 0 0 8px;">Last Played</h3>
+
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">October 1, 2026</p>
+								</td>
+							</tr>
+						</table>
+
+						<!-- Third column -->
+						<table class="block" align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="33%">
+							<tr>
+								<td align="center" style="padding: 15px 8px;">
+									<h3 style="color: #5d2e8c; font-family: Arial, sans-serif; font-size: 18px; margin: 0 0 8px;">Goal</h3>
+
+									<p class="column-text" style="color: #222222; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.4; margin: 0;">Top 500</p>
+								</td>
+							</tr>
+						</table>
+
+					</td>
+				</tr>
+			</table>
+
+			<!-- PROJECT 1 CHANGE: Radio button and checked-state interaction -->
+			<div id="team-selector" style="border-top: 2px solid #eeeeee; padding: 25px 0; text-align: center;">
+				<h2 style="color: #111111; font-family: Arial, sans-serif; font-size: 24px; margin: 0 0 12px;">Current Team</h2>
+
+				<p style="color: #444444; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.5; margin: 0 0 15px;">Select a character to view their current role on my team.</p>
+
+				<input class="character-choice" type="radio" name="character" id="spider-man" checked>
+				<input class="character-choice" type="radio" name="character" id="magik">
+				<input class="character-choice" type="radio" name="character" id="black-panther">
+				<input class="character-choice" type="radio" name="character" id="blade">
+
+				<label class="choice-label spider-man-label" for="spider-man">Spider-Man</label>
+				<label class="choice-label magik-label" for="magik">Magik</label>
+				<label class="choice-label black-panther-label" for="black-panther">Black Panther</label>
+				<label class="choice-label blade-label" for="blade">Blade</label>
+
+				<div class="character-slide spider-man-slide" style="background-color: #eeeeee; margin-top: 15px; padding: 20px;">
+					<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Spider-Man — Point:</strong> Spider-Man is my best character and has a 50/50 so it makes it easier for mixups with only 1 assist. Plus he has access to moves that can catch people across the screen both on the floor and the air.</p>
+				</div>
+
+				<div class="character-slide magik-slide" style="background-color: #eeeeee; margin-top: 15px; padding: 20px;">
+					<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Magik — Shooter:</strong> Magik helps control space and is easy to tag into if needed in order to get more assists. Can switch her out with blade for anchor since her assist is useful for controlling space and mixups.</p>
+				</div>
+
+				<div class="character-slide black-panther-slide" style="background-color: #eeeeee; margin-top: 15px; padding: 20px;">
+					<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Black Panther — Anti-Air:</strong> Black Panther has a useful anti-air projectile that is more or less easy to confirm off of and has very high damaging combos but needs more meter than usual which is why she is third.</p>
+				</div>
+
+				<div class="character-slide blade-slide" style="background-color: #eeeeee; margin-top: 15px; padding: 20px;">
+					<p style="color: #222222; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; margin: 0;"><strong>Blade — Anchor:</strong> Blade is placed last because even though he is my second best character, his anchor assist is very usseful for both mixups and neutral. I am able to switch him out for Magik if needed since he has the best projectiles in this team which can be better in certain matchups.</p>
+				</div>
+			</div>
+
+			<!-- Footer information: Always include an unsubscribe link! -->
+			<div style="padding: 0 0 20px;">
+				<p style="color: #777777; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; margin: 0 0 15px;">Feel free to <a href="#" style="color: #5d2e8c;">unsubscribe</a>.</p>
+
+				<!-- PROJECT 1 CHANGE: Updated assignment name -->
+				<p style="color: #777777; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; margin: 0;">COMP 584 Project 1</p>
+			</div>
+
+				</td>
+			</tr>
+		</table>
+
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>
